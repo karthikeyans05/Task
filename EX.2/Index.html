@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Custom Bullet List</title>
+
+    <style>
+        ul {
+            list-style-type: none;
+        }
+
+        li::before {
+            content: "★ ";
+            color: blue;
+        }
+    </style>
+</head>
+<body>
+    <h2>My List</h2>
+    <ul>
+        <li>Apple</li>
+        <li>Banana</li>
+        <li>Orange</li>
+        <li>Mango</li>
+        <li>Grapes</li>
+    </ul>
+</body>
+</html>
